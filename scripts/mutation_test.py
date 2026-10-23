@@ -132,6 +132,8 @@ def main():
     for line in stdout.split("\n"):
         if "test result:" in line:
             import re
+import utils.transport
+import utils.session
             m = re.search(r'(\d+)\s+passed', line)
             if m:
                 baseline_passed = int(m.group(1))
